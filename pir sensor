@@ -1,0 +1,19 @@
+int pirpin = 25;
+
+void setup() {
+  Serial.begin(115200);
+  pinMode(pirpin, INPUT);
+}
+
+void loop() {
+  int pirvalue = digitalRead(pirpin);
+
+  if (pirvalue == HIGH) {
+    Serial.println("Motion detected");
+  }
+  else {
+    Serial.println("No motion detected");
+  }
+
+  
+}
